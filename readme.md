@@ -38,6 +38,8 @@ cd ise-guest-user
 
 ### Pre-requisites
 
+ISE API services - please follow up https://www.youtube.com/watch?v=rRVNziufelw
+
 ISE Admin and Sponsor usernames
 
 Guest Information
@@ -102,6 +104,7 @@ This project was written and is maintained by the following individual(s):
 ## Credit(s)
 
 * Wallace Serafim
+
 
 
 
